@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Lantern Vault — a maze of three depths</title>
+<meta name="description" content="Carry a lantern through three seeded maze depths: gather sun shards, chart the map as you explore, dodge masked sentinels, and escape through the glowing gate. Timed and step-counted.">
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: radial-gradient(1200px 700px at 50% 38%, #241d42 0%, #0b0819 62%, #05040d 100%);
+    display: flex; align-items: center; justify-content: center;
+    font-family: system-ui, sans-serif; color: #f3e5c3;
+  }
+  #wrap { text-align: center; }
+  canvas {
+    display: block; margin: 0 auto; border-radius: 14px;
+    box-shadow: 0 24px 70px rgba(0,0,0,.65), 0 0 0 1px rgba(255,217,104,.35), 0 0 90px rgba(255,176,72,.12);
+    background: #14101f; cursor: pointer;
+  }
+  p { margin: 10px 0 0; font-size: 13px; color: #a99ad0; }
+  kbd {
+    background: #241d42; border: 1px solid rgba(255,217,104,.4); border-bottom-width: 2px;
+    border-radius: 5px; padding: 0 6px; font-family: inherit; color: #ffe9a3;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720" aria-label="The Lantern Vault maze game"></canvas>
+  <p><kbd>WASD</kbd>/<kbd>←↑↓→</kbd> walk · click a hall to pathfind · <kbd>P</kbd> pause · <kbd>R</kbd> restart · <kbd>N</kbd> new seed · <kbd>M</kbd> mute · add <kbd>?seed=7</kbd> to replay a vault</p>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
